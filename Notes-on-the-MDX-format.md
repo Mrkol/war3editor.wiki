@@ -1,4 +1,4 @@
-#The format
+# The format
 MDX is a binary model format. 
 It is a recursive structure that consists of chunks and objects. 
 A chunk is a block of data (bytes), that always starts with a 4 byte tag that represents it. 
@@ -13,7 +13,9 @@ I will use the following terminology to speak of the format:
 * A chunk's internal size is it's total size minus the 4 tag bytes and minus 4 size bytes, if the chunk is sized.
 * A chunk is called an array, if it's first 4 bytes represent the uint amount of objects of the same type, and afterwards there are exactly that amount of objects of the aforementioned type. In this case the amount of objects will be called the objective size.
 
-#MDLX — The model
+The exact structure of the chunks and objects can be seen in the Editor.ModelRepresentation.Chunks/Objects namespaces, or [here](http://gamedevs.org/uploads/mdx-warcraft3-file-format.txt). From here on I will only consider the specifics of certain chunks and objects, not their binary representation.
+
+# MDLX — The model
 The root chunk of the file is the MDLX chunk. 
 It is not sized, not fixed and not optional. It's total size always equals the size of the whole file.
 The MDLX chunk might consist of the following chunks in arbitrary order, all of which are primary, optional and sized
@@ -38,5 +40,4 @@ The MDLX chunk might consist of the following chunks in arbitrary order, all of 
 * CAMS — Cameras
 * CLID — Colliders
 
-The exact structure of the chunks and objects can be seen in the Editor.ModelRepresentation.Chunks/Objects namespaces, or [here](http://gamedevs.org/uploads/mdx-warcraft3-file-format.txt). From here on I will only consider the specifics of certain chunks and objects, not their binary representation.
 
