@@ -40,4 +40,33 @@ The MDLX chunk might consist of the following chunks in arbitrary order, all of 
 * CAMS — Cameras
 * CLID — Colliders
 
+# Nodes
+A node is a "base" object that has several properties that are shared by other objects:
+* String name
+* Uint object id
+* Uint parent id
+* 4 bytes of various flags
+* Geoset animations (?)
 
+# Bones
+A bone is the basic unit of the skeletal animation system. It consists of
+* A node
+* An id of the geoset that's linked to this bone
+* An id of the geoset animation that's linked to it
+Further details needed.
+
+# Geosets
+A geoset represents a mesh. It consists of 
+* An array of vertices
+* An array of normals
+* An array of primitive groups' types
+* An array of primitive groups' sizes
+* An index array for all primitive groups
+* Vertex groups???
+* Matrix groups???
+* Matrix index array???
+* A material id
+* Selection group???
+* Selection flags???
+* An extent and an array of extents???
+* UVs
