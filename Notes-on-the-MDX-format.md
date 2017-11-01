@@ -13,6 +13,11 @@ I will use the following terminology to speak of the format:
 * A chunk's internal size is it's total size minus the 4 tag bytes and minus 4 size bytes, if the chunk is sized.
 * A chunk is called an array, if it's first 4 bytes represent the uint amount of objects of the same type, and afterwards there are exactly that amount of objects of the aforementioned type. In this case the amount of objects will be called the objective size.
 
+An object is a logical block of data (bytes).
+* An object is called fixed, if it's length does not depend on it's contents and is always the same.
+* An object is called sized if it's first 4 bytes are it's inclusive size.
+* An object is called animateable if it can contain any of the track chunks (K*** tags).
+
 The exact structure of the chunks and objects can be seen in the Editor.ModelRepresentation.Chunks/Objects namespaces, or [here](http://gamedevs.org/uploads/mdx-warcraft3-file-format.txt). From here on I will only consider the specifics of certain chunks and objects, not their binary representation.
 
 # MDLX — The model
