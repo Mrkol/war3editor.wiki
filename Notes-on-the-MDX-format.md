@@ -52,6 +52,29 @@ A node is a "base" object that has several properties that are shared by other o
 * Uint parent id
 * 4 bytes of various flags
 * Geoset animations (?)
+The flags:
+* 0x00000000: helper
+* 0x00000001: don't inherit translation
+* 0x00000002: don't inherit rotation
+* 0x00000004: don't inherit scaling
+* 0x00000008: billboarded
+* 0x00000010: billboarded lock x
+* 0x00000020: billboarded lock y
+* 0x00000040: billboarded lock z
+* 0x00000080: camera anchored
+* 0x00000100: bone
+* 0x00000200: light
+* 0x00000400 event object
+* 0x00000800: attachment
+* 0x00001000 particle emitter
+* 0x00002000: collision shape
+* 0x00004000: ribbon emitter
+* 0x00008000: if particle emitter: emitter uses mdl, if particle emitter 2: unshaded
+* 0x00010000: if particle emitter: emitter uses tga, if particle emitter 2: mitives far z
+* 0x00020000: line emitter
+* 0x00040000: unfogged
+* 0x00080000: model space
+* 0x00100000: xy quad
 
 # Bones
 A bone is the basic unit of the skeletal animation system. It consists of
