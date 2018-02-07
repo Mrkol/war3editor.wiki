@@ -98,4 +98,5 @@ A geoset represents a mesh. It consists of
 * Selection flags???
 * An extent and an array of extents???
 * UVs
+
 Vertices are partitioned into groups. The vertex groups chunk (GNDX) maps each vertex to it's group. Each group is associated with at most 3 bones (TBC). Matrix index array (MATS) contains the groups' bone indices stored in order, counts of matrices being associated with groups are stored in-order in the group matrix counts chunk (MTGC). Obviously, each bone is associated with a single matrix.
