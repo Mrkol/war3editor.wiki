@@ -85,16 +85,17 @@ Further details needed.
 
 # Geosets
 A geoset represents a mesh. It consists of 
-* An array of vertices
-* An array of normals
-* An array of primitive groups' types
-* An array of primitive groups' sizes
-* An index array for all primitive groups
-* Vertex groups???
-* Matrix groups???
-* Matrix index array???
+* Vertices
+* Normals
+* Primitive groups' types
+* Primitive groups' sizes
+* Primitive groups indices (stored in order, in chunks of length PCNT[i] and of type PTYP[i])
+* Vertex groups
+* Group matrix counts
+* Matrix index array
 * A material id
 * Selection group???
 * Selection flags???
 * An extent and an array of extents???
 * UVs
+Vertices are partitioned into groups. The vertex groups chunk (GNDX) maps each vertex to it's group. Each group is associated with at most 3 bones (TBC). Matrix index array (MATS) contains the groups' bone indices stored in order, counts of matrices being associated with groups are stored in-order in the group matrix counts chunk (MTGC). Obviously, each bone is associated with a single matrix.
